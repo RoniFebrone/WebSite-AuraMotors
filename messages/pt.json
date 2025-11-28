@@ -1,0 +1,83 @@
+{
+  "header": {
+    "home": "Início",
+    "models": "Modelos",
+    "performance": "Performance",
+    "technology": "Tecnologia",
+    "contact": "Contato",
+    "exploreModels": "Explorar Modelos"
+  },
+  "hero": {
+    "title": "AURA MODEL S",
+    "subtitle": "O Futuro da Condução Elétrica",
+    "explorePerformance": "Explorar Performance",
+    "virtualTestDrive": "Test Drive Virtual"
+  },
+  "features": {
+    "title": "Tecnologia de Ponta",
+    "power": {
+      "title": "Motor Elétrico 750 hp",
+      "description": "Potência e eficiência incomparáveis"
+    },
+    "range": {
+      "title": "Autonomia de 620 km",
+      "description": "Viaje mais longe, preocupe-se menos"
+    },
+    "acceleration": {
+      "title": "0-100 km/h em 2,9s",
+      "description": "Aceleração ultrarrápida"
+    },
+    "charging": {
+      "title": "Carga Rápida",
+      "description": "80% em 20 minutos"
+    },
+    "autopilot": {
+      "title": "Piloto Automático AuraDrive™",
+      "description": "Sistema avançado de condução autônoma"
+    }
+  },
+  "models": {
+    "title": "Nossos Modelos",
+    "modelS": {
+      "name": "Aura Model S",
+      "type": "Performance",
+      "details": "Detalhes"
+    },
+    "modelX": {
+      "name": "Aura Model X",
+      "type": "SUV Elétrico",
+      "details": "Detalhes"
+    },
+    "modelE": {
+      "name": "Aura Model E",
+      "type": "Compacto Futurista",
+      "details": "Detalhes"
+    }
+  },
+  "technology": {
+    "title": "Tecnologia AuraDrive™",
+    "subtitle": "O Futuro da Condução Autônoma",
+    "description": "Nosso sistema avançado de condução autônoma utiliza sensores de última geração, tecnologia LIDAR e câmeras com IA para proporcionar uma experiência de condução segura e perfeita."
+  },
+  "comparison": {
+    "title": "Comparação de Modelos",
+    "speed": "Velocidade Máxima",
+    "range": "Autonomia",
+    "doors": "Portas",
+    "power": "Potência",
+    "price": "Preço"
+  },
+  "testimonials": {
+    "title": "O Que Nossos Clientes Dizem"
+  },
+  "dealers": {
+    "title": "Concessionárias Aura",
+    "scheduleVisit": "Agendar Visita"
+  },
+  "footer": {
+    "quickLinks": "Links Rápidos",
+    "socialMedia": "Redes Sociais",
+    "copyright": "© 2024 Aura Motors. Todos os direitos reservados."
+  }
+}
+

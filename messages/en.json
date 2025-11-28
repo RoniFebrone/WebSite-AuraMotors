@@ -1,0 +1,83 @@
+{
+  "header": {
+    "home": "Home",
+    "models": "Models",
+    "performance": "Performance",
+    "technology": "Technology",
+    "contact": "Contact",
+    "exploreModels": "Explore Models"
+  },
+  "hero": {
+    "title": "AURA MODEL S",
+    "subtitle": "The Future of Electric Driving",
+    "explorePerformance": "Explore Performance",
+    "virtualTestDrive": "Virtual Test Drive"
+  },
+  "features": {
+    "title": "Cutting-Edge Technology",
+    "power": {
+      "title": "750 hp Electric Motor",
+      "description": "Unmatched power and efficiency"
+    },
+    "range": {
+      "title": "620 km Range",
+      "description": "Travel further, worry less"
+    },
+    "acceleration": {
+      "title": "0-100 km/h in 2.9s",
+      "description": "Lightning-fast acceleration"
+    },
+    "charging": {
+      "title": "Fast Charging",
+      "description": "80% in 20 minutes"
+    },
+    "autopilot": {
+      "title": "AuraDrive™ Autopilot",
+      "description": "Advanced autonomous driving system"
+    }
+  },
+  "models": {
+    "title": "Our Models",
+    "modelS": {
+      "name": "Aura Model S",
+      "type": "Performance",
+      "details": "Details"
+    },
+    "modelX": {
+      "name": "Aura Model X",
+      "type": "Electric SUV",
+      "details": "Details"
+    },
+    "modelE": {
+      "name": "Aura Model E",
+      "type": "Futuristic Compact",
+      "details": "Details"
+    }
+  },
+  "technology": {
+    "title": "AuraDrive™ Technology",
+    "subtitle": "The Future of Autonomous Driving",
+    "description": "Our advanced autonomous driving system uses cutting-edge sensors, LIDAR technology, and AI-powered cameras to provide a safe and seamless driving experience."
+  },
+  "comparison": {
+    "title": "Model Comparison",
+    "speed": "Top Speed",
+    "range": "Range",
+    "doors": "Doors",
+    "power": "Power",
+    "price": "Price"
+  },
+  "testimonials": {
+    "title": "What Our Customers Say"
+  },
+  "dealers": {
+    "title": "Aura Dealerships",
+    "scheduleVisit": "Schedule Visit"
+  },
+  "footer": {
+    "quickLinks": "Quick Links",
+    "socialMedia": "Social Media",
+    "copyright": "© 2024 Aura Motors. All rights reserved."
+  }
+}
+
